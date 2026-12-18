@@ -4,7 +4,7 @@
 **Brand:** Zubair Analytics
 
 ## Project Overview
-An interactive sales performance dashboard analyzing business revenue, profit, products, regions, and sales trends.
+An Interactive Sales Performance Dashboard Analyzing Business Revenue, Profit, Products, Regions, and Sales Trends.
 
 ## Key Performance Indicators
 - Total Revenue: $17,100
