@@ -106,26 +106,11 @@ These are suggested follow-up actions based on the reported figures; the dashboa
 - **Project type:** Sales performance dashboard
 - **Analytical focus:** KPI reporting, sales trends, regional analysis, product profitability, category contribution, and business insight communication
 
-## 📁 Repository Structure
-
-```text
-sales-performance-dashboard-2024/
-├── README.md
-├── Sales-Performance-Dashboard-2024.pdf
-└── screenshots/
-    └── sales-performance-dashboard.png
-```
 
 ## 📄 Project Files
 
 - [📘 Open the full Sales Performance Dashboard PDF](Sales-Performance-Dashboard-2024.pdf)
 - [🖼️ View the dashboard screenshot](screenshots/sales-performance-dashboard.png)
-
-## ⚠️ Project Scope & Source Files
-
-This portfolio repository contains the exported dashboard report and a screenshot of its page. The original editable Excel workbook (`.xlsx` / `.xlsm`) and underlying source dataset were not included in the supplied project materials. Therefore, this repository documents and showcases the dashboard, but does not claim to provide a fully editable or reproducible workbook.
-
-All KPI values and findings above are transcribed from the supplied dashboard report. Regional and product figures are shown at the precision displayed in that report.
 
 ## 👤 About Zubair Analytics
 
